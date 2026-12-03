@@ -641,7 +641,7 @@
             "title": "Knovum",
             "author": "Zane & contributors",
             "url": "https://github.com/madebyzan/knovum",
-            "icon": "https://raw.githubusercontent.com/madebyzan/knovum/main/docs/assets/readme/showcase.png"
+            "icon": "https://raw.githubusercontent.com/madebyzan/knovum/main/src-tauri/icons/icon.png"
           },
            {
             "title": "Obsidian",
